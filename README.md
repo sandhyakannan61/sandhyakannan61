@@ -7,14 +7,20 @@
 
 ---
 
+
 ## 👩‍💻 About Me
 
-- 🎓 Final Year B.Tech Student in **Artificial Intelligence & Data Science**
-- 📊 CGPA: **8.93**
-- 💡 Passionate about building **AI-powered applications** and **data-driven solutions**
-- 🚀 Aspiring Software Engineer with interests in AI, Backend Development & Cloud
+I am **Sandhya Kannan**, a final-year **B.Tech student in Artificial Intelligence & Data Science** with a strong interest in **software engineering, artificial intelligence, and data-driven application development**.
 
----
+I enjoy developing practical solutions that combine **programming, data, and intelligent technologies** to address real-world problems. My technical experience includes **Python, Java, SQL, AI/ML, data analytics, web development, and data visualization**, along with hands-on experience building and deploying projects.
+
+I am continuously strengthening my problem-solving and development skills through **DSA, Core Java, Cloud Computing, and hands-on projects**, with the goal of building scalable and impactful software solutions.
+
+- 🎓 **B.Tech – Artificial Intelligence & Data Science**
+- 📊 **CGPA: 8.93**
+- 💻 **Focus:** Software Development | AI/ML | Data Analytics | Backend Development
+- 🚀 **Currently Learning:** DSA | Core Java | Cloud Computing
+- 🔍 **Interested In:** Building real-world, data-driven and intelligent applications
 
 ## 💻 Tech Stack
 
